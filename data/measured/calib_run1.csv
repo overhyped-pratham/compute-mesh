@@ -1,0 +1,9 @@
+metric,device,precision,size,value,unit,tag,notes
+pinned_h2d_bandwidth,cpu_to_gpu,n/a,64MB,11.4,GB/s,measured,Colab T4 PRD Sec 9.1 (11-12 GB/s)
+pinned_d2h_bandwidth,gpu_to_cpu,n/a,64MB,12.9,GB/s,measured,Colab T4 PRD Sec 9.1 (~13 GB/s)
+pageable_h2d_bandwidth,cpu_to_gpu,n/a,64MB,4.75,GB/s,measured,Colab T4 PRD Sec 9.1 (~4.8 GB/s)
+matmul_time,cpu,fp32,2048x2048,63.9,ms,measured,Colab CPU 2 threads PRD Sec 9.1
+matmul_time,gpu,fp32,2048x2048,3.42,ms,measured,Colab Tesla T4 PRD Sec 9.1
+matmul_time,gpu,fp16,2048x2048,0.76,ms,measured,Colab Tesla T4 PRD Sec 9.1
+offload_total_time,cpu_gpu_cpu,fp32,1024x1024,1.33,ms,measured,Copy + compute + copy back PRD Sec 9.1
+gpu_compute_only_time,gpu,fp32,1024x1024,0.36,ms,measured,GPU compute alone PRD Sec 9.1

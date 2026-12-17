@@ -1,0 +1,4 @@
+Environment Summary (Colab Tesla T4 Reference)
+CPU: Intel(R) Xeon(R) CPU @ 2.20GHz, 2 threads (lscpu reference)
+GPU: NVIDIA Tesla T4 (16 GB GDDR6, 320 GB/s datasheet spec)
+Notes: Calibration values encoded from PRD Section 9.1.

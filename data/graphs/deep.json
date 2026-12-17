@@ -1,0 +1,184 @@
+{
+  "name": "deep-12",
+  "source": "synthetic_seed_42",
+  "tasks": [
+    {
+      "id": "stage_0",
+      "op": "matmul_stage",
+      "flops": 8500000000.0,
+      "cost_ms": {
+        "cpu": 32.23,
+        "gpu": 1.84
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_1",
+      "op": "norm_act_stage",
+      "flops": 500000000.0,
+      "cost_ms": {
+        "cpu": 3.05,
+        "gpu": 0.71
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_0"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_2",
+      "op": "matmul_stage",
+      "flops": 8500000000.0,
+      "cost_ms": {
+        "cpu": 33.78,
+        "gpu": 2.75
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_1"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_3",
+      "op": "norm_act_stage",
+      "flops": 500000000.0,
+      "cost_ms": {
+        "cpu": 4.28,
+        "gpu": 0.64
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_2"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_4",
+      "op": "matmul_stage",
+      "flops": 8500000000.0,
+      "cost_ms": {
+        "cpu": 28.75,
+        "gpu": 1.84
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_3"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_5",
+      "op": "norm_act_stage",
+      "flops": 500000000.0,
+      "cost_ms": {
+        "cpu": 2.94,
+        "gpu": 0.85
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_4"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_6",
+      "op": "matmul_stage",
+      "flops": 8500000000.0,
+      "cost_ms": {
+        "cpu": 22.42,
+        "gpu": 2.08
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_5"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_7",
+      "op": "norm_act_stage",
+      "flops": 500000000.0,
+      "cost_ms": {
+        "cpu": 3.8,
+        "gpu": 0.87
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_6"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_8",
+      "op": "matmul_stage",
+      "flops": 8500000000.0,
+      "cost_ms": {
+        "cpu": 25.53,
+        "gpu": 2.62
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_7"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_9",
+      "op": "norm_act_stage",
+      "flops": 500000000.0,
+      "cost_ms": {
+        "cpu": 4.12,
+        "gpu": 0.6
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_8"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_10",
+      "op": "matmul_stage",
+      "flops": 8500000000.0,
+      "cost_ms": {
+        "cpu": 34.89,
+        "gpu": 2.78
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_9"
+      ],
+      "measure": "synthetic"
+    },
+    {
+      "id": "stage_11",
+      "op": "norm_act_stage",
+      "flops": 500000000.0,
+      "cost_ms": {
+        "cpu": 3.18,
+        "gpu": 0.68
+      },
+      "input_bytes": 16777216,
+      "output_bytes": 16777216,
+      "deps": [
+        "stage_10"
+      ],
+      "measure": "synthetic"
+    }
+  ]
+}
