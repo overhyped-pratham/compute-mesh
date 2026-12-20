@@ -1,0 +1,5 @@
+{
+  "name": "ComputeMesh",
+  "description": "Discrete-event simulator and HEFT-style heterogeneous compute scheduler for CPU + GPU task graphs with explicit measured transfer costs and fallback scheduling.",
+  "requestFramePermissions": []
+}
